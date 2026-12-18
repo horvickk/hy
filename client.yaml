@@ -1,0 +1,9 @@
+server: 188.137.234.77:123
+auth: "4c61b0d3cb8ca2089f41824f52a0f4f3d37e38ed"
+tls:
+  sni: bing.com
+  insecure: true
+socks5:
+  listen: 127.0.0.1:1080
+http:
+  listen: 127.0.0.1:8080
